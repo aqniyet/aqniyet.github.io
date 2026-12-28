@@ -16,7 +16,7 @@ No build step. Open `index.html` in a browser or use any static file server (e.g
 
 - One 648px column, one typeface (Space Grotesk 400/500 from Google Fonts), everything at 16px.
 - Colours are three custom properties with light and dark values: `--bg`, `--ink`, `--soft`.
-- Order: first-person introduction with contacts, "How I build", "Before", "Education". Jobs and education share one row shape (`.dated`).
+- Order: first-person introduction with contacts, "How I work", "Before", "Education". Jobs and education share one row shape (`.dated`).
 - Prints on one A4 page.
 
 ### Resume Pages
